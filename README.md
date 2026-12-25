@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Faruk 👋
 
-<!--
-**faremare16/faremare16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 16-year-old student from Sarajevo learning full-stack web development by building real projects. Right now I'm focused on Java, Spring Boot, PostgreSQL, and Angular.
 
-Here are some ideas to get you started:
+#### 🛠️ Currently learning & using
+- **Backend:** Java, Spring Boot, Spring Security (JWT), PostgreSQL
+- **Frontend:** Angular, TypeScript, Tailwind CSS
+- **Tools:** Git, GitHub, Postman, IntelliJ IDEA, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Featured project
+- **[vendra-marketplace](https://github.com/faremare16/vendra-marketplace)** — A full-stack online marketplace (OLX-style) currently in development. Features REST API, JWT authentication, role & ownership checks, pagination, and a dark-mode Angular UI.
+
+#### 📫 Contact
+- Email: `farukmirojevic185@gmail.com`
